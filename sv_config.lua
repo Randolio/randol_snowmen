@@ -1,0 +1,30 @@
+return {
+    Reward = { min = 600, max = 1000, }, -- per snowman collected.
+    Snowmen = {
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(-374.0548, 6230.472, 30.4462) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(1558.4845, 6449.3965, 22.8348) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(3314.504, 5165.038, 17.386) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(1709.097, 4680.172, 41.919) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(-1414.734, 5101.661, 59.248) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(1988.997, 3830.344, 31.376) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(234.725, 3103.582, 41.434) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(2357.556, 2526.069, 45.5) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(1515.591, 1721.268, 109.26) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(-45.725, 1963.218, 188.93) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(-1517.221, 2140.711, 54.936) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(-2830.558, 1420.358, 99.885) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(-2974.7288, 713.9555, 27.3101) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(-1938.257, 589.845, 118.757) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(-456.1271, 1126.6056, 324.7816) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(-820.763, 165.984, 70.254) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(218.7153, -104.1239, 68.7078) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(902.2285, -285.8174, 64.6523) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(-777.0854, 880.5856, 202.3774) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(1270.0951, -645.7452, 66.9289) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(180.9037, -904.4719, 29.6439) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(-958.819, -780.149, 16.819) },
+        { model = `xm3_Prop_XM3_Snowman_01b`, coords = vec3(-1105.3816, -1398.6503, 4.1505) },
+        { model = `xm3_Prop_XM3_Snowman_01c`, coords = vec3(-252.2187, -1561.5228, 30.8514) },
+        { model = `xm3_Prop_XM3_Snowman_01a`, coords = vec3(1340.639, -1585.771, 53.218) },
+    }
+}
