@@ -109,7 +109,7 @@ AddEventHandler('entityDamaged', function(entity)
     if not snowmen[index].dead then
         snowmen[index].dead = true
         local coords = GetEntityCoords(entity)
-        AddOwnedExplosion(cache.ped, coords.x, coords.y, coords.z, 36, 0.2, false, true, 0.0)
+        AddOwnedExplosion(cache.ped, coords.x, coords.y, coords.z, 18, 0.03, false, true, 0.0)
         if snowmen[index].soundId then
             StopSound(snowmen[index].soundId)
             ReleaseSoundId(snowmen[index].soundId)
@@ -123,4 +123,5 @@ AddEventHandler('entityDamaged', function(entity)
             showMidsizedMessage('SNOWMEN', ('%s/25 Snowmen destroyed'):format(completed))
         end
     end
+
 end)
