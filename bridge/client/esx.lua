@@ -1,6 +1,6 @@
 if GetResourceState('es_extended') ~= 'started' then return end
 
-RegisterNetEvent('esx:playerLoaded', function(xPlayer)
+RegisterNetEvent('esx:playerLoaded', function()
     LocalPlayer.state.isLoggedIn = true
 end)
 
