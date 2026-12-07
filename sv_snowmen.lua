@@ -1,4 +1,5 @@
 local Server = lib.load('sv_config')
+local Strings = lib.load('strings')
 local totalSnowmen = #Server.Snowmen
 local playerCollects = {}
 
@@ -44,7 +45,7 @@ lib.callback.register('randol_snowmen:server:destroySnowman', function(source, i
     local ok, paid = pcall(AddMoney, player, 'cash', amt)
     data.paying[index] = nil
     if not ok then
-        warn(('Snowman reward failed for player %s: %s'):format(source, paid))
+        warn(Strings.rewardFailed:format(source, paid))
         return false
     end
     if paid == false then return false end

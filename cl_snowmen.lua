@@ -1,3 +1,4 @@
+local Strings = lib.load('strings')
 local snowmen = {}
 local storedPoints = {}
 local pendingClaims = {}
@@ -152,7 +153,7 @@ AddEventHandler('entityDamaged', function(entity)
             if coords then
                 AddOwnedExplosion(cache.ped, coords.x, coords.y, coords.z, 18, 0.03, false, true, 0.0)
             end
-            showMidsizedMessage('SNOWMEN', ('%s/%s Snowmen destroyed'):format(completed, total))
+            showMidsizedMessage(Strings.title, Strings.progress:format(completed, total))
             return
         end
     end
