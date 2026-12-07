@@ -12,7 +12,7 @@ end
 
 function AddMoney(xPlayer, moneyType, amount)
     local account = moneyType == 'cash' and 'money' or moneyType
-    xPlayer.addAccountMoney(account, amount, "lantern")
+    return xPlayer.addAccountMoney(account, amount, 'collected-snowman')
 end
 
 AddEventHandler('esx:playerLoaded', function(source)

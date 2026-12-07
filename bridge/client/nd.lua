@@ -1,6 +1,6 @@
 if not lib.checkDependency('ND_Core', '2.0.0') then return end
 
-RegisterNetEvent('ND:characterLoaded', function(character)
+RegisterNetEvent('ND:characterLoaded', function()
     LocalPlayer.state.isLoggedIn = true
 end)
 

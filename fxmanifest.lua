@@ -19,4 +19,8 @@ server_scripts {
     'sv_snowmen.lua',
 }
 
+files {
+    'strings.lua',
+}
+
 lua54 'yes'
