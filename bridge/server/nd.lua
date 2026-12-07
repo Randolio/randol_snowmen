@@ -13,7 +13,7 @@ function GetPlyIdentifier(Player)
 end
 
 function AddMoney(Player, moneyType, amount)
-    Player.addMoney(moneyType, amount)
+    return Player.addMoney(moneyType, amount)
 end
 
 AddEventHandler('ND:characterLoaded', function(character)

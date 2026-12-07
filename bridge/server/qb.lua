@@ -11,7 +11,7 @@ function GetPlyIdentifier(Player)
 end
 
 function AddMoney(Player, moneyType, amount)
-    Player.Functions.AddMoney(moneyType, amount, "collected-snowman")
+    return Player.Functions.AddMoney(moneyType, amount, 'collected-snowman')
 end
 
 RegisterNetEvent('QBCore:Server:OnPlayerLoaded', function()
